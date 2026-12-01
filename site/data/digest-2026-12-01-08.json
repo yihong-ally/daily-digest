@@ -1,0 +1,375 @@
+{
+  "date": "2026-12-01",
+  "slot": "08",
+  "edition": "晨报",
+  "updatedAt": "2026-12-01T09:00:59+08:00",
+  "coverage": {
+    "from": "2026-11-30T21:30:00+08:00",
+    "to": "2026-12-01T09:00:00+08:00"
+  },
+  "siteName": "每日前沿简报",
+  "sections": {
+    "headlines": {
+      "label": "今日必读",
+      "items": [
+        {
+          "title": "马克龙喊话特朗普：别干涉法国总统选举",
+          "summary": "法国总统马克龙11月30日接受Politico采访时表示，美国总统特朗普应远离法国总统选举，外国领导人不应干涉他国政治。看点：美法领导人公开互呛，跨大西洋关系再添变数，也牵动欧洲选情走向。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740375.shtml",
+          "tag": "外交摩擦"
+        },
+        {
+          "title": "法国前总统萨科齐二审维持5年监禁判决",
+          "summary": "巴黎上诉法院11月30日就萨科齐非法接受竞选资助案作出二审判决，维持一审5年监禁。看点：法国前总统实刑落地，欧洲政坛司法追责信号强烈。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740360.shtml",
+          "tag": "政坛震动"
+        },
+        {
+          "title": "以军加沙南部开火致2死17伤",
+          "summary": "据巴勒斯坦通讯社报道，以军11月30日在加沙南部汗尤尼斯控制区外开火，纳赛尔医疗中心称已致2名巴勒斯坦人死亡、17人受伤。看点：停火脆弱期再起流血事件，中东局势短期难降温。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740361.shtml",
+          "tag": "中东冲突"
+        },
+        {
+          "title": "国际刑警组织第94届全体大会首次在香港开幕",
+          "summary": "国际刑警组织第94届全体大会11月30日在香港开幕，约160个成员、740名代表参会，为期4天，系中国第三次承办、首次在港举办。看点：全球警务合作主场外交，香港国际地位再获背书。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/dwq/2026/11-30/10740348.shtml",
+          "tag": "国际会议"
+        },
+        {
+          "title": "全国大回暖破纪录，最强厄尔尼诺影响今冬",
+          "summary": "11月30日石家庄最高气温超24℃，打破当地11月下旬历史纪录，未来一周全国气温普遍偏高，南方多地或挑战12月最暖纪录。看点：暖冬叠加厄尔尼诺，能源、农业和健康安排都需提前应对。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740349.shtml",
+          "tag": "极端天气"
+        }
+      ]
+    },
+    "ai": {
+      "label": "AI · 大模型动态",
+      "items": [
+        {
+          "title": "马斯克整合编程产品，Cursor改名Grok Build上线",
+          "summary": "马斯克11月30日宣布将旗下AI编程产品Cursor与原有编程产品统一整合为Grok Build品牌，推出面向开发者和企业团队的全新AI编程平台，智能体窗口提速3倍。看点：编程Agent赛道再添巨头玩家，开发者工具格局面临重洗。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/034/760.htm",
+          "tag": "编程Agent"
+        },
+        {
+          "title": "亚马逊推出AI原生Docs、Sheets、Slides办公套件",
+          "summary": "AWS发布AI原生文档、表格和幻灯片工具，内置名为Quick的AI智能体可主动参与编辑操作，直接对标微软和谷歌。看点：办公软件AI化进入正面交锋，企业采购选择将更多元。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+          "tag": "办公AI"
+        },
+        {
+          "title": "苹果与多家新闻出版商签约，让Siri AI更好用",
+          "summary": "苹果与主流媒体品牌及地方媒体达成内容合作，以提升Siri的AI回答能力，与正因使用新闻内容被起诉的其他AI公司形成对比。看点：内容授权换能力，AI助手竞争转向版权合规战。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+          "tag": "Siri升级"
+        },
+        {
+          "title": "OpenAI新模型20分钟破解200年素描本作者之谜",
+          "summary": "OpenAI最新模型ChatGPT 6.2 Astra检索海量历史档案，仅用20分钟找出匿名1808年素描本的作者，历史学家已核验成果。看点：AI在数学编程之外的学术发现能力被验证，研究范式或生变。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/034/763.htm",
+          "tag": "模型能力"
+        },
+        {
+          "title": "三星重工瞄准全球首个大型浮式数据中心订单",
+          "summary": "据彭博社报道，三星重工业有望拿下美国首个大型浮式数据中心项目，计划建在得克萨斯州一条河上，基本设计已接近完成，目前全球尚无大型浮式数据中心运营。看点：算力基建绕开陆地选址阻力，数据中心形态开始向水上延伸。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/034/787.htm",
+          "tag": "算力基建"
+        },
+        {
+          "title": "英伟达收紧芯片管控，增人手加追踪防走私",
+          "summary": "英伟达宣布通过新增岗位和追踪要求强化芯片出口管控，称期待与美国国会和政府合作打击走私和转运。看点：AI芯片地缘博弈升级，合规成本将传导至整条供应链。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+          "tag": "芯片管制"
+        }
+      ]
+    },
+    "tech": {
+      "label": "科技硬核",
+      "items": [
+        {
+          "title": "亚马逊AWS上线基于英特尔Diamond Rapids的M9i实例",
+          "summary": "AWS于11月29日宣布基于英特尔尚未正式发布的Diamond Rapids处理器的通用型EC2 M9i实例以预览版上线，成为新一代至强早期商业化里程碑。看点：云厂商抢先首发新至强，企业算力选型窗口提前打开。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/034/791.htm",
+          "tag": "云算力"
+        },
+        {
+          "title": "思科携手AWS推出AI智能体安全运营方案",
+          "summary": "思科11月30日宣布与AWS合作推出Splunk SecOps on AWS，利用AI智能体自动识别风险、调查威胁并提出应对建议，即日起至12月4日开启测试预览，计划2027年正式推出。看点：安全运营进入Agent自动化时代，中小企业防护门槛降低。",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4092925346398977?f=rss",
+          "tag": "安全Agent"
+        },
+        {
+          "title": "加纳金融系统遭网络攻击后限制取款",
+          "summary": "加纳央行宣布暂时限制客户从银行账户和移动钱包取款，此前金融系统上周末遭网络攻击，被认为是智能体集群所为，数字支付中断数日。看点：AI驱动的攻击首次瘫痪一国支付体系，金融网络安全警钟敲响。",
+          "source": "奇客Solidot",
+          "url": "https://www.solidot.org/story?sid=86031",
+          "tag": "网络安全"
+        },
+        {
+          "title": "SpaceX拟用布鲁姆能源燃料电池为得州AI数据中心供电",
+          "summary": "据提交给得州空气质量监管部门的文件，SpaceX计划在星际基地使用布鲁姆能源的燃料电池系统为其AI数据中心供电。看点：航天巨头自建AI算力并锁定独立电源，能源与算力捆绑成新趋势。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkaqrkn3086654.shtml",
+          "tag": "数据中心"
+        },
+        {
+          "title": "苹果给Mac推了macOS 27.3第三个开发者测试版",
+          "summary": "苹果向Mac用户推送macOS 27.3开发者预览版Beta 3，距上次更新隔了14天。看点：版本节奏稳定，开发者可提前适配新系统。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/034/779.htm",
+          "tag": "苹果"
+        },
+        {
+          "title": "宇树王兴兴说AI越强越靠数据和算力，芯片产能得赶紧扩",
+          "summary": "宇树科技CEO王兴兴在企业论坛上表示，AI能力增强后数据和算力最关键，大规模提升芯片产能是产业迫切需求。看点：机器人公司掌门人对算力瓶颈的直接表态。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/034/724.htm",
+          "tag": "AI算力"
+        }
+      ]
+    },
+    "finance": {
+      "label": "财经 · 市场",
+      "items": [
+        {
+          "title": "特朗普媒体集团抛售比特币并举债偿还近9亿美元债务",
+          "summary": "在贷款方要求11月底前按面值偿还后，特朗普媒体科技集团已回购剩余8.835亿美元可转换票据，并抛售部分比特币、举债筹资。看点：关联政治概念股的资产负债表压力显现，加密资产持仓成偿债筹码。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkaqrkn7534630.shtml",
+          "tag": "债务回购"
+        },
+        {
+          "title": "澳大利亚股市四连涨，ASX200升至8955点",
+          "summary": "澳大利亚S&P/ASX200指数上涨0.3%至8955.00点，有望连续第四个交易日上涨，金融和房地产板块领涨，原材料板块下滑。看点：亚太市场风险偏好回暖，银行股成隔夜资金避风港。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkaqrkn3097970.shtml",
+          "tag": "亚太股市"
+        },
+        {
+          "title": "日韩股市开盘分化，韩国KOSPI涨1%",
+          "summary": "12月1日日经225指数开盘报60045.94点微跌0.04%，韩国综合股价指数开盘上涨1%至5275.40点。看点：韩股强势开盘或带动亚洲科技股情绪，隔夜美股走势值得对照。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkaqrkn3101305.shtml",
+          "tag": "开盘行情"
+        },
+        {
+          "title": "高盛预测2027年新兴市场本币债券回报率达10%",
+          "summary": "高盛指出，在全球经济增长平稳、通胀降温背景下，新兴市场本币债券2027年有望实现建设性回报，但各类资产表现将分化。看点：美元资产之外的新选择，新兴市场配置价值被重新定价。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkaqrks9762576.shtml",
+          "tag": "债券展望"
+        },
+        {
+          "title": "特斯拉Cybertruck成美国销售最快二手皮卡",
+          "summary": "在高油价和通胀加剧背景下，特斯拉Cybertruck近期成为美国市场销售速度最快的二手皮卡，消费者争相抢购二手电动车。看点：油价高企正改写美国二手车消费结构，电动皮卡保值率受关注。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkaqrkn3092410.shtml",
+          "tag": "二手车市"
+        }
+      ]
+    },
+    "economy": {
+      "label": "宏观经济",
+      "items": [
+        {
+          "title": "印度首席经济顾问：本财年GDP增速仍将达7%",
+          "summary": "印度首席经济顾问周一表示，即使截至2027年3月的本财年下半年增速放缓，全年GDP仍将实现7%增长。看点：全球主要经济体中印度增速领先，新兴市场增长引擎地位强化。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkaqrkn3130987.shtml",
+          "tag": "印度经济"
+        },
+        {
+          "title": "联合国贸发会议：全球贸易呈选择性碎片化趋势",
+          "summary": "联合国贸发会议11月30日发布《2026贸易与发展报告》，指出地缘经济学正重塑世界经济逻辑，全球化未倒退但呈碎片化，深刻改变发展中国家贸易机遇。看点：全球南方与区域一体化被寄予厚望，外贸企业需重估市场布局。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740309.shtml",
+          "tag": "全球贸易"
+        },
+        {
+          "title": "三星部分Galaxy S25或因专利侵权面临对美出口禁令",
+          "summary": "美国国际贸易委员会认定三星侵犯日本Maxell专利，违反1930年关税法第337条款，对部分Galaxy S25发布有限排除令和停止侵权令，通知刊登于联邦公报。看点：专利战叠加贸易管制，消费电子出口风险上升。",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4092925743170057?f=rss",
+          "tag": "出口禁令"
+        },
+        {
+          "title": "北京出台方案促旅行服务出口和入境消费",
+          "summary": "《北京市促进旅行服务出口 扩大入境消费工作方案》11月30日发布，围绕文化旅游、商务会展、体育赛事、医疗健康等重点领域提出举措。看点：入境消费成稳外贸新抓手，文旅与医疗行业将直接受益。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740307.shtml",
+          "tag": "入境消费"
+        },
+        {
+          "title": "海南低税率没减收，企业所得税个税都涨超两成",
+          "summary": "海南自贸港实行双15%所得税优惠，今年前10月企业所得税、个人所得税分别增长22.7%和26.4%。看点：低税率与税收增长并行的样本数据。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740294.shtml",
+          "tag": "自贸港"
+        }
+      ]
+    },
+    "education": {
+      "label": "教育",
+      "items": [
+        {
+          "title": "越来越多特殊儿童进普通班级，融合教育如何落地",
+          "summary": "随着越来越多特殊儿童进入普通班级随班就读，如何为每个孩子提供适合的教育成为现实课题，涉及师资配备、课程调整与支持体系。看点：融合教育从理念走向操作细节，家长和学校都需了解政策边界。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/edu/2026/12-01/10740373.shtml",
+          "tag": "融合教育"
+        },
+        {
+          "title": "浙大团队发布侵入式脑机接口系统DeepAxtiv",
+          "summary": "浙江大学计算机学院与双脑中心脑机接口团队联合多家医疗机构和科研单位，发布侵入式脑机接口系统DeepAxtiv，为难治性抑郁症患者带来新疗法。看点：脑机接口从实验室走向临床，高校科研转化路径受关注。",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4092935059341825?f=rss",
+          "tag": "脑机接口"
+        }
+      ]
+    },
+    "internet": {
+      "label": "互联网大厂",
+      "items": [
+        {
+          "title": "亚马逊米高梅公布《战神金刚》真人电影首批剧照",
+          "summary": "亚马逊米高梅影业11月30日公布真人版《战神金刚》首批6张剧照，亨利·卡维尔等主演造型首次亮相，影片计划2027年在Prime Video上线。看点：亚马逊加码IP自制内容，流媒体内容战再升温。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/034/770.htm",
+          "tag": "流媒体"
+        },
+        {
+          "title": "中国发布伦理指引规范智能机器人研发",
+          "summary": "中国发布伦理指引规范智能机器人研发，同时对部分腿式机器人相关物项实施出口管制；同期DeepSeek招聘AI Agent方向实习生及全职员工。看点：机器人产业规则与人才争夺同步提速，大厂布局方向清晰。",
+          "source": "钛媒体",
+          "url": "https://www.tmtpost.com/8223572.html",
+          "tag": "机器人监管"
+        },
+        {
+          "title": "谷歌用AI发现化学反应，自动实验室或改写科研方式",
+          "summary": "谷歌与Molecule.one合作，用AI发现了一个有商业价值的化学反应。看点：自动化实验室从药物研发到材料科学的潜力被验证。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "tag": "AI科研"
+        },
+        {
+          "title": "谷歌在争议中撤回原来的AI训练数据政策",
+          "summary": "在消费者权益组织批评和律所调查后，谷歌撤回了引发争议的AI训练做法。看点：大厂训练数据合规压力正在显性化。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+          "tag": "谷歌"
+        }
+      ]
+    },
+    "life": {
+      "label": "生活 · 消费",
+      "items": [
+        {
+          "title": "国内金饰克价重回1100元上方",
+          "summary": "11月30日国内主流品牌足金饰品价格普遍上调约10元/克，集中报价在1103元/克附近，较11月中旬低点有所修复。看点：金价反弹直接影响婚嫁和送礼预算，入手时机需重新盘算。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740316.shtml",
+          "tag": "金价反弹"
+        },
+        {
+          "title": "陪拍陪诊陪爬山走热，花钱买陪伴成新消费",
+          "summary": "陪拍照、陪爬山、陪打球、陪诊等服务需求上升，越来越多人愿意为陪伴类服务付费，覆盖旅游、就医、运动等日常场景。看点：孤独经济催生新职业，消费者需注意服务规范与安全边界。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740381.shtml",
+          "tag": "陪伴经济"
+        }
+      ]
+    }
+  },
+  "watchlist": {
+    "stocks": [
+      {
+        "id": "sh000001",
+        "name": "上证指数",
+        "code": "000001",
+        "value": 3674.49,
+        "unit": "点",
+        "changePct": 1.89,
+        "ytd": null,
+        "note": "A股大盘基准 · 实时行情"
+      },
+      {
+        "id": "sz399006",
+        "name": "创业板指",
+        "code": "399006",
+        "value": 2542.18,
+        "unit": "点",
+        "changePct": 4.02,
+        "ytd": null,
+        "note": "成长股风向标 · 实时行情"
+      },
+      {
+        "id": "comex_gold",
+        "name": "COMEX 黄金(期货)",
+        "code": "GC",
+        "value": 4500,
+        "unit": "美元/盎司",
+        "changePct": null,
+        "ytd": null,
+        "static": true,
+        "note": "静态参考值 · 未接实时行情源，涨跌以行情软件为准"
+      }
+    ],
+    "funds": [
+      {
+        "id": "fund_founder",
+        "name": "方正富邦新兴成长混合A",
+        "code": "—",
+        "value": 2.2426,
+        "unit": "累计净值(元)",
+        "changePct": null,
+        "ytd": 64.32,
+        "note": "分散配置电新/有色/化工，年内回报 64.32%，同类前 5%"
+      },
+      {
+        "id": "fund_yinhua",
+        "name": "银华甄选价值成长混合A",
+        "code": "—",
+        "value": 1.9302,
+        "unit": "累计净值(元)",
+        "changePct": null,
+        "ytd": 30.85,
+        "note": "化工/电力对冲配置，近一年最大回撤仅 14.20%"
+      },
+      {
+        "id": "fund_wanjia",
+        "name": "万家精选混合A",
+        "code": "—",
+        "value": 3.6882,
+        "unit": "累计净值(元)",
+        "changePct": null,
+        "ytd": 36.38,
+        "note": "能源为底，逢低布局消费/有色，年内 36.38%"
+      },
+      {
+        "id": "fund_huaan_gold",
+        "name": "华安黄金ETF",
+        "code": "518880",
+        "value": 1031,
+        "unit": "规模(亿元)",
+        "changePct": null,
+        "ytd": null,
+        "note": "黄金主题基金龙头，规模 1031 亿元"
+      }
+    ]
+  }
+}
