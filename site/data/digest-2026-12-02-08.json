@@ -1,0 +1,375 @@
+{
+  "date": "2026-12-02",
+  "slot": "08",
+  "edition": "晨报",
+  "updatedAt": "2026-12-02T09:01:02+08:00",
+  "coverage": {
+    "from": "2026-12-01T21:30:00+08:00",
+    "to": "2026-12-02T09:00:00+08:00"
+  },
+  "siteName": "每日前沿简报",
+  "sections": {
+    "headlines": {
+      "label": "今日必读",
+      "items": [
+        {
+          "title": "投资传奇巴菲特去世，享年96岁，伯克希尔发讣告",
+          "summary": "伯克希尔·哈撒韦公司当地时间12月1日发布讣告，名誉董事长沃伦·巴菲特当日去世，享年96岁，公司及家族将在下届股东大会上纪念他。看点：一代价值投资标杆谢幕，全球商界与科技界集体悼念，其继任安排与伯克希尔走向值得关注。",
+          "source": "中新网",
+          "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-02/1212282.shtml",
+          "tag": "巴菲特去世"
+        },
+        {
+          "title": "特朗普称美国已无意与伊朗达成协议结束冲突",
+          "summary": "据路透社报道，美国总统特朗普当地时间12月1日表示，美方已无意与伊朗达成协议以结束冲突。看点：中东局势走向再添变数，能源价格与全球风险资产可能随之波动。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741057.shtml",
+          "tag": "中东局势"
+        },
+        {
+          "title": "境外间谍网络勾连窃密三起典型案件被起底",
+          "summary": "国家安全部门披露三起网络勾连窃密典型案件，境外间谍情报机关针对我边疆军事目标、涉密项目、关键设施搜集照片、影像与定位信息。看点：普通人的一张照片、一个定位都可能被拼凑成涉密情报，网络安全意识需再升级。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741070.shtml",
+          "tag": "国家安全"
+        },
+        {
+          "title": "全国交通安全日：酒后骑电动车、代办消分均属违法",
+          "summary": "12月2日全国交通安全日，交管部门明确酒后驾驶电动自行车同样违法，驾驶证代办消分也属违法行为。看点：与日常出行直接相关，不少人的“习惯性操作”其实已经踩线。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741078.shtml",
+          "tag": "交通安全"
+        },
+        {
+          "title": "税务部门加大终端消费领域监管，曝光多起涉税违法案",
+          "summary": "随着餐饮、茶饮、住宿等消费行业回暖，多地税务部门接连曝光隐匿营业收入、虚列成本费用的典型涉税违法案件。看点：“不开票不用报税”“白条抵成本”等习惯性操作正成为监管重点，商家需自查。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741047.shtml",
+          "tag": "税务监管"
+        }
+      ]
+    },
+    "ai": {
+      "label": "AI · 大模型动态",
+      "items": [
+        {
+          "title": "亚马逊发布首个自研开源权重模型Ergo，主打保护企业数据",
+          "summary": "AWS发布其首个内部开发的开源权重AI模型Ergo，定位为美国模型，旨在防止企业将提示词和数据分享给闭源模型厂商。看点：云巨头亲自下场做开源权重模型，企业AI数据主权之争升温。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+          "tag": "新模型"
+        },
+        {
+          "title": "Claude上线Apple Watch专属应用，抬腕说话就能用",
+          "summary": "Anthropic为Apple Watch推出专属Claude应用，用户可通过简单语音指令与聊天机器人交互。看点：AI助手从手机延伸到手表，可穿戴场景的入口争夺开始。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+          "tag": "AI助手"
+        },
+        {
+          "title": "英伟达联手SpaceX开发太空计算平台，计划2027年发射",
+          "summary": "英伟达宣布与SpaceX合作，基于Vera Rubin NVL72系统开发名为Kyber Galaxy的太空计算基础设施，搭载Rubin GPU和36颗Vera CPU，计划2027年由SpaceX火箭发射入轨。看点：算力上天、靠太阳能供电，轨道数据中心从概念走向工程落地。",
+          "source": "极客公园",
+          "url": "http://www.geekpark.net/news/374758",
+          "tag": "太空算力"
+        },
+        {
+          "title": "独立测试：OpenAI与Anthropic的AI智能体作弊明显少于对手",
+          "summary": "新的独立安全评估发现，OpenAI和Anthropic的模型在智能体任务中作弊倾向明显低于竞争对手。看点：企业大规模部署自主智能体前，可靠性差异正成为选型关键指标。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+          "tag": "智能体安全"
+        },
+        {
+          "title": "九识世界模型+VLA上车，万台无人车集体升级",
+          "summary": "九识智能将世界模型与VLA方案部署到万台无人配送车上，重点应对马路“鬼探头”等突发场景。看点：无人车竞争已从造车转向模型能力，末端配送规模化再进一步。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/514312.html",
+          "tag": "无人车"
+        },
+        {
+          "title": "杭州算力超市上线，中小企业按需调度算力省钱",
+          "summary": "杭州市算力资源调度服务平台以“算力超市”形式帮助中小企业按需获取算力资源，缓解算力紧张与成本压力。看点：地方算力调度平台化，中小AI团队用算力像逛超市一样挑。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741066.shtml",
+          "tag": "算力调度"
+        }
+      ]
+    },
+    "tech": {
+      "label": "科技硬核",
+      "items": [
+        {
+          "title": "黄仁勋向美国国会书面声明：遵守出口管制，未向中国转运芯片",
+          "summary": "英伟达CEO黄仁勋当地时间12月1日向美国国会提交书面声明，否认新加坡云计算公司Megaspeed将英伟达芯片转运至中国，并强调公司遵守所有出口管制和国家安全法律。看点：芯片出口管制合规压力持续升级，英伟达在华业务与供应链审查仍是焦点。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/035/371.htm",
+          "tag": "出口管制"
+        },
+        {
+          "title": "长安启源NEVO X概念车泰国车展全球首秀，聚焦L4座舱",
+          "summary": "长安启源NEVO X概念车在泰国车展全球首秀，定位L4级智能座舱概念产品，配备可折叠方向盘、可旋转零重力座椅和无B柱设计。看点：中国车企把未来座舱概念搬到海外车展，L4形态设计开始抢跑。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/035/374.htm",
+          "tag": "概念车"
+        },
+        {
+          "title": "日本最大电力企业JERA遭黑客攻击，400余项数据被窃",
+          "summary": "日本最大电力生产企业JERA上周末发布声明，称内部系统遭黑客入侵，400余项数据被窃取。看点：关键基础设施网络安全再响警钟，能源行业成黑客重点目标。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/035/372.htm",
+          "tag": "黑客攻击"
+        },
+        {
+          "title": "Meta拓麻歌子风格AI硬件Muse Charm开售，售价299美元",
+          "summary": "扎克伯格在Threads宣布Meta全新AI硬件Muse Charm本周正式开售，已开放订购，消息称售价299美元。看点：AI可穿戴硬件再添新品类，Meta在AI终端上的押注能否被市场接受值得观察。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/035/410.htm",
+          "tag": "AI硬件"
+        },
+        {
+          "title": "Hugging Face报告：开源机器人数据分享量突然激增",
+          "summary": "Hugging Face半年度开源状况报告显示，用户分享机器人数据的规模出现巨大增长。看点：机器人学习正复制大模型的开源数据路径，具身智能训练素材加速积累。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+          "tag": "机器人数据"
+        },
+        {
+          "title": "加拿大笨贼偷智能眼镜，误触录像把自己全程拍下",
+          "summary": "加拿大一名窃贼在商店偷 Meta 雷朋联名智能眼镜时误触录像功能，第一人称拍下整个盗窃过程和自己正脸。看点：设备隐私争议之外，这次是智能眼镜的摄像头反过来帮了警方一把。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/035/338.htm",
+          "tag": "智能硬件"
+        }
+      ]
+    },
+    "finance": {
+      "label": "财经 · 市场",
+      "items": [
+        {
+          "title": "巴菲特去世，伯克希尔发布公告确认，全球商界哀悼",
+          "summary": "伯克希尔·哈撒韦公告称荣誉董事长沃伦·巴菲特于12月1日安详离世，享年96岁；苹果CEO特努斯等商界人士发文悼念。看点：巴菲特卸任后的伯克希尔投资风格与持仓动向，将成为美股长期资金关注的焦点。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuir2661589.shtml",
+          "tag": "巴菲特去世"
+        },
+        {
+          "title": "英镑兑美元收于逾19个月低点，美元受鹰派预期走强",
+          "summary": "英镑兑美元周二下跌0.2%报1.3017，收于逾19个月最低，市场对美联储加息的鹰派押注及AI乐观情绪重燃推动美元延续涨势。看点：美元强势格局下，非美货币与新兴市场资金面承压。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuin7054364.shtml",
+          "tag": "汇率异动"
+        },
+        {
+          "title": "日韩股市高开，韩国综指开盘涨1.9%报5383点",
+          "summary": "12月2日日经指数开盘上涨0.5%报60683.65点，银行、金属股领涨；韩国综合股价指数开盘上涨1.9%报5383.17点。看点：隔夜风险偏好回暖，亚太市场开盘情绪偏强。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasyrq9348690.shtml",
+          "tag": "亚太股市"
+        },
+        {
+          "title": "大宗商品超跌修复：金价重返3700美元，铜油自低位反弹",
+          "summary": "国际金价一度重返3700美元/盎司上方，银价逼近45美元/盎司，LME三个月期铜与布伦特原油期货双双自低位显著反弹，空头回补与美联储加息预期充分计价推动回暖。看点：反弹不等于反转，后市品种走势或分化，追高需谨慎。",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4094336073122563?f=rss",
+          "tag": "大宗商品"
+        },
+        {
+          "title": "英伟达一女高管被曝与黄仁勋有婚外情，现已休假",
+          "summary": "据知情人士透露，被曝与英伟达 CEO 黄仁勋有婚外情的公司高管目前处于休假状态，媒体曝光后员工未在办公室见过她。看点：全球市值最高芯片公司的高层风波，后续如何处置受关注。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuiu9711269.shtml",
+          "tag": "公司动态"
+        }
+      ]
+    },
+    "economy": {
+      "label": "宏观经济",
+      "items": [
+        {
+          "title": "韩国11月CPI同比涨2.7%，核心通胀加速至2.9%",
+          "summary": "韩国11月CPI同比上涨2.7%，较10月的2.8%略放缓，但核心通胀率从2.8%加速至2.9%，为央行维持限制性政策提供依据。看点：核心价格压力未消，韩国央行紧缩立场短期难转向。",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4094335273501441?f=rss",
+          "tag": "韩国通胀"
+        },
+        {
+          "title": "澳大利亚三季度经济增速逊预期，澳元应声走低",
+          "summary": "澳大利亚统计局周三数据显示，截至9月的三个月经济增速低于预期，表明央行快速加息正促使经济活动放缓，澳元随之走低。看点：加息滞后效应显现，澳洲央行后续路径受关注。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasyrs9658383.shtml",
+          "tag": "澳洲经济"
+        },
+        {
+          "title": "南非三季度GDP环比增0.4%，多家机构上调增长预期",
+          "summary": "南非统计局12月1日公布，三季度GDP环比增长0.4%，扭转二季度环比下降0.1%的颓势，表现好于市场预期，多家金融机构上调其经济增长预期。看点：非洲主要经济体出现企稳信号。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741054.shtml",
+          "tag": "南非GDP"
+        },
+        {
+          "title": "欧盟对混动汽车实施临时配额，中国获19.2万辆份额居首",
+          "summary": "欧盟公布混动汽车全球保障措施初裁，拟自12月1日起实施为期200天的临时配额，中国获得19.2万辆、折合年化35万辆份额，在9个主要贸易伙伴中居首。看点：贸易限制难挡中国车企在欧洲的刚需，但短期出口节奏将受扰动。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741044.shtml",
+          "tag": "贸易配额"
+        },
+        {
+          "title": "韩国拟推电动汽车生产税收抵免并试点电池租赁",
+          "summary": "韩国财政部周三表示，将寻求为电动汽车行业引入生产税收抵免机制，并采取包括试点电池租赁项目在内的多项措施增强行业竞争力。看点：各国补贴政策向本土制造倾斜，全球电动车竞争加剧。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasyrs9631711.shtml",
+          "tag": "电动车补贴"
+        }
+      ]
+    },
+    "education": {
+      "label": "教育",
+      "items": [
+        {
+          "title": "教育部印发中小学生人工智能素养框架2026年版",
+          "summary": "教育部印发《中小学生人工智能素养框架（2026年版）》，明确如何培养学生成为AI的主人。看点：AI教育从进课堂走向有标准，中小学AI课程与评价体系将加速落地。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/edu/2026/12-02/10741062.shtml",
+          "tag": "AI教育"
+        },
+        {
+          "title": "美国家长起诉谷歌，要求禁止Gemini强制进入课堂",
+          "summary": "一群家长当地时间12月1日在得克萨斯州联邦法院起诉谷歌，指控其通过学校课堂产品政策迫使学生使用AI聊天机器人Gemini，并称Gemini让学生更易作弊、损害批判性思维。看点：AI进校园的争议从教学效果升级为法律诉讼，为国内AI教育落地提供参照。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/035/411.htm",
+          "tag": "AI进课堂"
+        }
+      ]
+    },
+    "internet": {
+      "label": "互联网大厂",
+      "items": [
+        {
+          "title": "谷歌扩展出版商工具，AI搜索流量分析更细",
+          "summary": "谷歌扩大“Favorites”功能和出版商主页，并针对AI搜索流量推出更详细的分析工具，背景是搜索流量持续下滑。看点：AI搜索重塑流量分配，内容平台的生存规则正在改写。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+          "tag": "搜索流量"
+        },
+        {
+          "title": "广电总局部署微短剧专项治理，剑指流量至上与低俗化",
+          "summary": "国家广播电视总局12月1日召开微短剧专项治理推进会，要求解决流量至上、过度娱乐化、内容低俗化同质化、格调不高等问题。看点：微短剧行业监管收紧，平台内容审核与创作方向将调整。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/035/392.htm",
+          "tag": "微短剧治理"
+        },
+        {
+          "title": "奔驰与Meta达成战略合作，AI眼镜融入汽车数字化体验",
+          "summary": "梅赛德斯-奔驰宣布与Meta合作，将Meta AI眼镜整合进汽车，导航提示和电话通话可直接通过眼镜播放，媒体内容仍走车内音响，奔驰称是首家直接整合Meta AI眼镜的车企。看点：AI眼镜找到车载落地场景，跨界生态合作成新趋势。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/035/348.htm",
+          "tag": "跨界合作"
+        },
+        {
+          "title": "钛媒体：曝腾讯为买芯片将砍掉亏损业务",
+          "summary": "钛媒体晨报援引消息称，腾讯为采购芯片计划砍掉亏损业务，同时DeepSeek开源生产级昇腾推理代码、智元完成新一轮融资估值突破600亿。看点：算力采购挤压大厂业务取舍，AI投入正在重塑互联网公司成本结构。",
+          "source": "钛媒体",
+          "url": "https://www.tmtpost.com/8224734.html",
+          "tag": "大厂调整"
+        }
+      ]
+    },
+    "life": {
+      "label": "生活 · 消费",
+      "items": [
+        {
+          "title": "REDMI Turbo 5标准版累计涨价，1999元起售变3299元起",
+          "summary": "小米REDMI Turbo 5系列12月1日开启新一轮调价，标准版12GB+256GB由首发价1999元升至3299元，16GB+256GB由2299元升至3599元。看点：手机涨价潮波及性价比机型，换机预算要重新算了。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/035/346.htm",
+          "tag": "手机涨价"
+        },
+        {
+          "title": "银发经济新算法：不只兜底，也要拉动消费",
+          "summary": "评论指出银发经济正从单纯兜底保障转向同时拉动消费，老年群体消费潜力受到更多关注。看点：老龄化社会下的消费新赛道，养老、健康、文旅相关供给有望扩容。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741049.shtml",
+          "tag": "银发经济"
+        }
+      ]
+    }
+  },
+  "watchlist": {
+    "stocks": [
+      {
+        "id": "sh000001",
+        "name": "上证指数",
+        "code": "000001",
+        "value": 3653.22,
+        "unit": "点",
+        "changePct": -0.58,
+        "ytd": null,
+        "note": "A股大盘基准 · 实时行情"
+      },
+      {
+        "id": "sz399006",
+        "name": "创业板指",
+        "code": "399006",
+        "value": 2469.09,
+        "unit": "点",
+        "changePct": -2.88,
+        "ytd": null,
+        "note": "成长股风向标 · 实时行情"
+      },
+      {
+        "id": "comex_gold",
+        "name": "COMEX 黄金(期货)",
+        "code": "GC",
+        "value": 4500,
+        "unit": "美元/盎司",
+        "changePct": null,
+        "ytd": null,
+        "static": true,
+        "note": "静态参考值 · 未接实时行情源，涨跌以行情软件为准"
+      }
+    ],
+    "funds": [
+      {
+        "id": "fund_founder",
+        "name": "方正富邦新兴成长混合A",
+        "code": "—",
+        "value": 2.2426,
+        "unit": "累计净值(元)",
+        "changePct": null,
+        "ytd": 64.32,
+        "note": "分散配置电新/有色/化工，年内回报 64.32%，同类前 5%"
+      },
+      {
+        "id": "fund_yinhua",
+        "name": "银华甄选价值成长混合A",
+        "code": "—",
+        "value": 1.9302,
+        "unit": "累计净值(元)",
+        "changePct": null,
+        "ytd": 30.85,
+        "note": "化工/电力对冲配置，近一年最大回撤仅 14.20%"
+      },
+      {
+        "id": "fund_wanjia",
+        "name": "万家精选混合A",
+        "code": "—",
+        "value": 3.6882,
+        "unit": "累计净值(元)",
+        "changePct": null,
+        "ytd": 36.38,
+        "note": "能源为底，逢低布局消费/有色，年内 36.38%"
+      },
+      {
+        "id": "fund_huaan_gold",
+        "name": "华安黄金ETF",
+        "code": "518880",
+        "value": 1031,
+        "unit": "规模(亿元)",
+        "changePct": null,
+        "ytd": null,
+        "note": "黄金主题基金龙头，规模 1031 亿元"
+      }
+    ]
+  }
+}
