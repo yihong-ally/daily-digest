@@ -1,0 +1,375 @@
+{
+  "date": "2026-12-18",
+  "slot": "08",
+  "edition": "晨报",
+  "updatedAt": "2026-12-18T09:01:08+08:00",
+  "coverage": {
+    "from": "2026-12-17T21:30:00+08:00",
+    "to": "2026-12-18T09:00:00+08:00"
+  },
+  "siteName": "每日前沿简报",
+  "sections": {
+    "headlines": {
+      "label": "今日必读",
+      "items": [
+        {
+          "title": "旅法大熊猫欢黎黎圆嘟嘟今天平安回到中国",
+          "summary": "中国动物园协会与法国博瓦勒动物园合作项目取得预期成果，两只2021年8月出生的雌性大熊猫“欢黎黎”“圆嘟嘟”于今日7点04分平安接返回国。看点：中法大熊猫保护合作阶段性收官，后续国内安置与繁育安排值得关注。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750759.shtml",
+          "tag": "大熊猫回国"
+        },
+        {
+          "title": "七部门印发基层卫生“十五五”规划，基层看病有新政",
+          "summary": "国家卫生健康委、国家发展改革委等7个部门联合印发《基层卫生健康发展“十五五”规划》，部署未来五年基层医疗服务体系建设。看点：基层医疗资源下沉直接关系县域和农村居民的就医便利与费用。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750767.shtml",
+          "tag": "基层医疗"
+        },
+        {
+          "title": "普京称将回应北约遏制，在受威胁方向部署兵力",
+          "summary": "俄罗斯总统普京17日在俄国防部部务委员会扩大会议上表示，北约持续扩张军事设施、在俄边境附近部署进攻性武器，俄方将在受到威胁的方向部署相应兵力。看点：俄与北约军事对峙再度升温，欧洲安全局势与能源市场情绪可能受牵动。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750731.shtml",
+          "tag": "俄北约对峙"
+        },
+        {
+          "title": "普京宣布俄军控制乌军多个重要防御枢纽",
+          "summary": "据俄新社17日报道，普京在俄国防部部务扩大会议上总结2026年俄军作战情况，宣布俄方控制乌军多个重要防御枢纽。看点：俄乌战场态势出现新节点，后续谈判与西方援助走向值得持续跟踪。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750743.shtml",
+          "tag": "俄乌战况"
+        },
+        {
+          "title": "东盟香港经贸中心开幕，超千人出席共话区域合作",
+          "summary": "东盟香港经贸中心17日在香港举行开幕典礼，东盟成员国政要、11个国家驻华及驻港外交使节和各界嘉宾等超1000人出席。看点：香港与东盟经贸合作平台落地，为区域贸易与投资提供新通道。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/dwq/2026/12-17/10750727.shtml",
+          "tag": "东盟合作"
+        }
+      ]
+    },
+    "ai": {
+      "label": "AI · 大模型动态",
+      "items": [
+        {
+          "title": "Mistral发布两款开源小模型，对标中国开源AI",
+          "summary": "法国AI初创公司Mistral发布两款更小但能力较强的开放权重模型，在性能与效率上对标中国竞争对手，目标是争夺AI前沿领先地位。看点：欧洲开源力量正面挑战中国开源模型，开源大模型竞争格局再添变量。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "tag": "开源模型"
+        },
+        {
+          "title": "Claude上线语音功能，可语音触发任务和写邮件",
+          "summary": "Anthropic为Claude新增语音交互能力，用户可以通过语音触发任务、撰写邮件，还能对与他人的对话进行实时翻译。看点：AI助手从打字走向语音，办公场景的交互方式正在被改写。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+          "tag": "语音助手"
+        },
+        {
+          "title": "Meta的Muse语音模型向开发者开放",
+          "summary": "Meta宣布驱动Muse语音交互的同一模型现已向开发者开放使用。看点：Meta把语音能力做成开发者基础设施，应用内语音交互的门槛进一步降低。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+          "tag": "语音模型"
+        },
+        {
+          "title": "DeepSeek上线语音聊天，可以给“大肥鱼”打电话了",
+          "summary": "DeepSeek近日上线“语音助手”功能，支持陪聊、回答问题、查信息、帮写、帮分析等能力。看点：国产大模型补齐语音交互入口，日常使用体验向通用助手靠拢。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/043/783.htm",
+          "tag": "语音上线"
+        },
+        {
+          "title": "谷歌联手英伟达苹果英特尔，本地跑大模型提速1.6倍",
+          "summary": "谷歌开发者博客17日宣布携手英伟达、苹果、英特尔增强跨平台端侧推理运行时LiteRT，让Gemma 4在电脑上跑得更快、更省电，本地推理提速1.6倍。看点：端侧AI算力打通全平台，不依赖云端的大模型应用加速落地。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/043/801.htm",
+          "tag": "端侧推理"
+        },
+        {
+          "title": "Anthropic实验：1000个Agent自建协作系统，删掉80%提示词更聪明",
+          "summary": "Anthropic公开实验，将1000个Agent放入同一任务环境，不给现成协作平台，30小时内完成36612次数据库写入和311734次读取，输出Token降至此前方案约三分之一。看点：多智能体自主协作的工程范式正在被验证，Agent落地路径更清晰。",
+          "source": "雷峰网",
+          "url": "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html",
+          "tag": "多智能体"
+        }
+      ]
+    },
+    "tech": {
+      "label": "科技硬核",
+      "items": [
+        {
+          "title": "中国团队高压下观测到270K以上超导转变，刷新纪录",
+          "summary": "吉林大学两个科研团队在氢基超导研究中，于高压条件下观测到270K（约-3℃）及以上的超导转变，刷新美德联合团队250K的LaH10纪录，在三元La-Sc-H体系中取得突破。看点：超导转变温度逼近室温，若走向实用将改写能源输送与医疗设备。",
+          "source": "奇客Solidot",
+          "url": "https://www.solidot.org/story?sid=86198",
+          "tag": "超导突破"
+        },
+        {
+          "title": "美光投250亿美元在纽约建首个HBM先进封装基地",
+          "summary": "美光科技宣布计划投资250亿美元，在纽约州马西建设其在美国本土的首个高带宽内存（HBM）先进封装基地，面向未来HBM产品。看点：AI算力核心部件HBM的本土化扩产，将影响全球存储芯片供应格局。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/043/770.htm",
+          "tag": "HBM扩产"
+        },
+        {
+          "title": "吉利与沃尔沃洽谈欧洲工厂产能合作，预计很快公告",
+          "summary": "知情人士称吉利确实正与沃尔沃洽谈欧洲工厂产能合作，预计很快发布公告，属于吉利在欧洲落地本地化生产战略的一部分。看点：中国车企借欧洲伙伴产能快速出海，规避初期重资产投入。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/043/816.htm",
+          "tag": "车企出海"
+        },
+        {
+          "title": "苹果将iPhone 6s Plus和XS Max列入停产产品",
+          "summary": "苹果12月17日更新支持文档，正式将iPhone 6s Plus和iPhone XS Max两款机型列入停产（Obsolete）产品列表。看点：老机型维修与配件供应将受限，持有这些机型的用户需留意售后变化。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/043/793.htm",
+          "tag": "机型停产"
+        },
+        {
+          "title": "VirtualBox开发团队几乎全部离开，前成员考虑接手维护",
+          "summary": "据Phoronix报道，Oracle虚拟机软件VirtualBox开发团队几乎全部离开，前开发者Alexander Eichner表示部分前成员正评估以新名称继续开发，相关计划仍在评估阶段。看点：老牌开源虚拟机项目面临社区分叉，企业软件维护模式再受关注。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/043/740.htm",
+          "tag": "开源分叉"
+        },
+        {
+          "title": "谷歌ChromeBook上线Apps Lab预览版，一键跑Linux桌面应用",
+          "summary": "谷歌为Googlebook推出Apps Lab应用早期预览版，用户可一键安装运行Linux桌面应用，初始化时自动完成Debian 13环境安装，无需再用Terminal启动Linux程序。看点：ChromeOS生产力边界扩展，桌面应用生态进一步打通。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/043/807.htm",
+          "tag": "Linux应用"
+        }
+      ]
+    },
+    "finance": {
+      "label": "财经 · 市场",
+      "items": [
+        {
+          "title": "布伦特原油涨4%，中东航运再遭袭击叠加股市走强",
+          "summary": "原油上涨，布伦特原油涨4%，受金融市场整体情绪偏乐观、中东航运再遭袭击威胁该地区能源外运量影响，科技股反弹带动股市走强。看点：地缘风险与风险偏好同时推升油价，能源成本与通胀预期需跟踪。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepaiq3152744.shtml",
+          "tag": "原油大涨"
+        },
+        {
+          "title": "英伟达拟按每块GPU每小时5美元向云厂商分成",
+          "summary": "英伟达已向海外云服务商提出新的定价和收入分成方案，将保留数据中心服务器所有权，由云服务商对外出租算力，拟每块GPU出租1小时先拿5美元。看点：芯片巨头从卖硬件转向算力分成，AI基建商业模式生变。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/roll/2026-12-18/doc-inkepaiq3219022.shtml",
+          "tag": "算力分成"
+        },
+        {
+          "title": "英伟达130亿美元收购Hugging Face，承诺维持中立",
+          "summary": "据彭博社18日凌晨报道，为打消外界对斥资近130亿美元收购Hugging Face的疑虑，英伟达承诺将维持后者中立性。看点：开源社区平台归属巨头，开发者生态的中立性承诺能否兑现受关注。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/043/806.htm",
+          "tag": "巨额收购"
+        },
+        {
+          "title": "微软Copilot付费席位约3800万个，增速放缓不再披露",
+          "summary": "知情人士透露，微软截至9月末Microsoft 365 Copilot付费席位约3800万个，因增速大幅放缓，微软未对外披露该数字。看点：企业AI付费转化放缓，AI变现节奏成为市场关注焦点。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepaht1268491.shtml",
+          "tag": "AI变现"
+        },
+        {
+          "title": "日韩股市开盘涨跌不一，日经225涨0.67%",
+          "summary": "日经225指数上午开盘报60168.13点，涨幅0.67%；韩国综合股价指数（KOSPI）开盘下跌0.2%，至5145.57点。看点：亚太市场分化，日本央行利率决议前市场情绪谨慎。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepaht1319249.shtml",
+          "tag": "亚太股市"
+        }
+      ]
+    },
+    "economy": {
+      "label": "宏观经济",
+      "items": [
+        {
+          "title": "日本11月核心CPI升至2.6%，连续第三个月扩大",
+          "summary": "日本官方数据显示，11月核心消费者价格指数同比上涨2.6%，涨幅连续第三个月扩大，受电费大幅上涨推动，通胀升至一年来最高水平。看点：通胀压力蔓延强化日本央行继续加息的理由，日元与全球利率走向受牵动。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepaiq3202699.shtml",
+          "tag": "日本通胀"
+        },
+        {
+          "title": "日本国债下跌，市场普遍预计日本央行今日加息",
+          "summary": "日本央行会议结果将于今日公布，结果公布前东京市场日本国债价格下跌，10年期国债收益率上升6个基点至2.715%，30年期上升7个基点至3.950%。看点：加息预期已提前反映在债市，决议落地后的市场反应值得关注。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkephqs6037165.shtml",
+          "tag": "日债下跌"
+        },
+        {
+          "title": "美国银行：澳大利亚央行更可能加息而非干预澳元",
+          "summary": "美国银行称，面对助长通胀的疲软汇率，澳大利亚央行更有可能再次加息，而非干预市场以支撑澳元。看点：弱汇率与通胀的权衡下，澳央行政策路径或偏紧，影响澳元与大宗商品定价。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepahy0699756.shtml",
+          "tag": "澳央行加息"
+        },
+        {
+          "title": "美国商务部拟要求受限芯片加装地理停用机制",
+          "summary": "美国商务部长卢特尼克表示，将要求芯片制造商为出口管制芯片加入软件，使芯片若流入被禁地点即无法使用。看点：出口管制由禁售延伸至禁用，全球AI芯片供应链合规成本上升。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "tag": "芯片管制"
+        },
+        {
+          "title": "民主党参议员质疑425亿美元宽带计划偏袒SpaceX",
+          "summary": "美国参议院13名民主党议员提出质疑，指出在总额达425亿美元、旨在提升高速宽带普及率的计划中，美国商务部在对待SpaceX公司时存在偏袒。看点：联邦资金分配争议升温，宽带基建与商业航天利益交织。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepaht1302491.shtml",
+          "tag": "宽带争议"
+        }
+      ]
+    },
+    "education": {
+      "label": "教育",
+      "items": [
+        {
+          "title": "谷歌因儿童隐私违规被罚10亿美元，学校家长可关学生AI搜索",
+          "summary": "谷歌宣布为学校和家长提供更多管理学生AI功能的权限，允许关闭Google搜索中的AI Overview、AI Mode等功能，此前学校若想用Google搜索必须接受相关AI功能；此次调整与谷歌和FTC达成的和解协议有关，谷歌同意支付10亿美元。看点：校园AI使用边界首次被监管明确，家长与学校的控制权增强。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/043/805.htm",
+          "tag": "校园AI监管"
+        },
+        {
+          "title": "光学工程教育家金国藩院士逝世，享年97岁",
+          "summary": "清华大学发布讣告，中国工程院院士、光学工程专家、教育家金国藩因病于2026年12月17日19时10分在北京逝世，享年97岁，他是我国光学仪器、光学信息处理和二元光学领域主要奠基人之一。看点：一代光学教育奠基人谢幕，其学术与育人遗产值得铭记。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/043/787.htm",
+          "tag": "院士逝世"
+        }
+      ]
+    },
+    "internet": {
+      "label": "互联网大厂",
+      "items": [
+        {
+          "title": "苹果收紧Apple账户规则：大陆需绑+86手机号，换区等90天",
+          "summary": "苹果更新Apple账户规则，中国大陆地区切换需绑定+86手机号，新增90天换区等待期，2027年1月21日起生效，家人共享群组受影响。看点：跨区使用Apple服务的门槛提高，海淘与多区账号用户需提前规划。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/043/803.htm",
+          "tag": "苹果新规"
+        },
+        {
+          "title": "Lovable支持用AI生成原生iOS和安卓应用",
+          "summary": "AI应用构建工具Lovable宣布扩展至原生移动应用，帮助用户创建、测试并向苹果和谷歌应用商店提交原生iOS与Android应用。看点：vibe-coding从网页走向原生App，个人开发者门槛进一步降低。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+          "tag": "AI编程"
+        },
+        {
+          "title": "腾讯混元发布新一代图像模型Hy Image3.5",
+          "summary": "据钛媒体晨报汇总，腾讯混元发布新一代图像模型Hy Image3.5。看点：国内大厂图像生成模型迭代加速，内容创作与营销场景竞争加剧。",
+          "source": "钛媒体",
+          "url": "https://www.tmtpost.com/8245032.html",
+          "tag": "图像模型"
+        },
+        {
+          "title": "美国拟给受限英伟达芯片加地理停用，出口管制升级",
+          "summary": "美国计划为受限英伟达GPU加装地理停用机制，管制从禁售延伸到禁用；英伟达拟130亿美元收购Hugging Face。看点：芯片管制从卖不卖变成能不能用，AI基建格局可能重写。",
+          "source": "钛媒体",
+          "url": "https://www.tmtpost.com/8245130.html",
+          "tag": "芯片管制"
+        }
+      ]
+    },
+    "life": {
+      "label": "生活 · 消费",
+      "items": [
+        {
+          "title": "几十元手搓“保暖房”走红，消防提示太危险",
+          "summary": "入冬降温后，几十元自制“保暖房”在网络上走红，消防部门提示此类做法存在较大安全隐患。看点：低成本取暖需求旺盛，但安全风险不容忽视，居家取暖需谨慎。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750751.shtml",
+          "tag": "取暖安全"
+        },
+        {
+          "title": "冰雪装备市场2026年有望破千亿，同比增34.79%",
+          "summary": "2025年我国冰雪装备市场规模达846.6亿元，同比增长34.79%，2026年有望突破千亿元，冰雪消费持续升温带动装备制造。看点：冰雪经济从旅游延伸到装备制造，相关消费与就业机会增多。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750752.shtml",
+          "tag": "冰雪消费"
+        }
+      ]
+    }
+  },
+  "watchlist": {
+    "stocks": [
+      {
+        "id": "sh000001",
+        "name": "上证指数",
+        "code": "000001",
+        "value": 3982.65,
+        "unit": "点",
+        "changePct": 1.41,
+        "ytd": null,
+        "note": "A股大盘基准 · 实时行情"
+      },
+      {
+        "id": "sz399006",
+        "name": "创业板指",
+        "code": "399006",
+        "value": 2606.2,
+        "unit": "点",
+        "changePct": 2.84,
+        "ytd": null,
+        "note": "成长股风向标 · 实时行情"
+      },
+      {
+        "id": "comex_gold",
+        "name": "COMEX 黄金(期货)",
+        "code": "GC",
+        "value": 4500,
+        "unit": "美元/盎司",
+        "changePct": null,
+        "ytd": null,
+        "static": true,
+        "note": "静态参考值 · 未接实时行情源，涨跌以行情软件为准"
+      }
+    ],
+    "funds": [
+      {
+        "id": "fund_founder",
+        "name": "方正富邦新兴成长混合A",
+        "code": "—",
+        "value": 2.2426,
+        "unit": "累计净值(元)",
+        "changePct": null,
+        "ytd": 64.32,
+        "note": "分散配置电新/有色/化工，年内回报 64.32%，同类前 5%"
+      },
+      {
+        "id": "fund_yinhua",
+        "name": "银华甄选价值成长混合A",
+        "code": "—",
+        "value": 1.9302,
+        "unit": "累计净值(元)",
+        "changePct": null,
+        "ytd": 30.85,
+        "note": "化工/电力对冲配置，近一年最大回撤仅 14.20%"
+      },
+      {
+        "id": "fund_wanjia",
+        "name": "万家精选混合A",
+        "code": "—",
+        "value": 3.6882,
+        "unit": "累计净值(元)",
+        "changePct": null,
+        "ytd": 36.38,
+        "note": "能源为底，逢低布局消费/有色，年内 36.38%"
+      },
+      {
+        "id": "fund_huaan_gold",
+        "name": "华安黄金ETF",
+        "code": "518880",
+        "value": 1031,
+        "unit": "规模(亿元)",
+        "changePct": null,
+        "ytd": null,
+        "note": "黄金主题基金龙头，规模 1031 亿元"
+      }
+    ]
+  }
+}
