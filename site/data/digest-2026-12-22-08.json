@@ -1,0 +1,368 @@
+{
+  "date": "2026-12-22",
+  "slot": "08",
+  "edition": "晨报",
+  "updatedAt": "2026-12-22T09:01:03+08:00",
+  "coverage": {
+    "from": "2026-12-21T21:30:00+08:00",
+    "to": "2026-12-22T09:00:00+08:00"
+  },
+  "siteName": "每日前沿简报",
+  "sections": {
+    "headlines": {
+      "label": "今日必读",
+      "items": [
+        {
+          "title": "星舰第16次试飞，发射塔成功夹住助推器",
+          "summary": "美国中部时间12月21日下午，SpaceX重型运载火箭“星舰”从得克萨斯州发射升空实施第16次试飞，发射塔成功捕获助推器。看点：可重复使用火箭的回收技术再进一步，直接关系未来太空运输成本。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752670.shtml",
+          "tag": "星舰试飞"
+        },
+        {
+          "title": "我国成功发射微厘空间低轨卫星系统两组卫星",
+          "summary": "12月22日2时37分，我国在酒泉卫星发射中心用快舟一号甲运载火箭，成功将微厘空间低轨卫星系统07组01星、02星送入预定轨道。看点：低轨卫星星座建设提速，为导航增强和卫星互联网铺路。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752669.shtml",
+          "tag": "卫星发射"
+        },
+        {
+          "title": "安理会推荐波拉德任联合国代理秘书长两个月",
+          "summary": "当地时间21日，联合国安理会向联大推荐主管管理战略、政策和合规事务的副秘书长凯瑟琳·波拉德为代理秘书长，任期2027年1月1日至2月28日。看点：下任联合国秘书长遴选陷入僵局，代理安排只是过渡。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752671.shtml",
+          "tag": "联合国"
+        },
+        {
+          "title": "新一股寒潮明起影响我国，南方降雨增多",
+          "summary": "今明天我国大部气温短暂回升，23日至26日新一股寒潮来袭，各地气温陆续转为偏低，未来三天南方降雨增多。看点：出行和穿衣安排需提前调整，寒潮对交通和能源保供有影响。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752685.shtml",
+          "tag": "寒潮来袭"
+        },
+        {
+          "title": "澳门特首述职获肯定，各界表态对接十五五规划",
+          "summary": "国家主席习近平21日下午在中南海瀛台会见来京述职的澳门特区行政长官岑浩辉，澳门各界人士表示将主动对接国家“十五五”规划。看点：澳门“一国两制”实践进入新阶段，政策方向值得关注。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/dwq/2026/12-22/10752674.shtml",
+          "tag": "澳门述职"
+        }
+      ]
+    },
+    "ai": {
+      "label": "AI · 大模型动态",
+      "items": [
+        {
+          "title": "Anthropic发布Claude Opus 5.6和Sonnet 5.6两款新模型",
+          "summary": "Anthropic推出Claude Opus 5.6和Sonnet 5.6两款新模型，并同步发布系统卡，旨在不增加使用成本的情况下提升处理复杂商业任务的能力。看点：头部厂商在推理和商业任务上继续加码，企业用户的选择更多。",
+          "source": "Hacker News",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "tag": "新模型"
+        },
+        {
+          "title": "谷歌上线手机版Antigravity，手机上也能指挥AI写代码",
+          "summary": "谷歌12月21日发布博文，宣布AI编程智能体工具Antigravity已作为原生移动应用登陆Android和iOS。看点：编程智能体从桌面走向手机，随时随地指挥AI写代码成为可能。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/045/434.htm",
+          "tag": "编程智能体"
+        },
+        {
+          "title": "Meta推出Muse Network，AI智能体帮你和朋友约饭",
+          "summary": "当地时间周一，Meta正式推出Muse Network，允许用户的个人AI智能体与朋友的Muse直接沟通，帮双方找到都有空的时间一起吃晚饭。看点：智能体开始替人社交，AI助手从工具变成“社交代理”。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/045/435.htm",
+          "tag": "智能体"
+        },
+        {
+          "title": "紫东太初开源4B具身模型，参数砍半能力反升",
+          "summary": "紫东太初开源4B具身智能新模型，聚焦物理世界感知和本体控制，号称参数砍半能力反升，一脑多形真机可稳定运行。看点：小参数具身模型降低机器人落地门槛，国内开源生态再添一员。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/518393.html",
+          "tag": "具身智能"
+        },
+        {
+          "title": "OpenAI放宽限制，推出面向网络安全人员的专用模型",
+          "summary": "面对企业客户投诉，OpenAI发布新的网络安全模型，放宽对模型的部分限制，帮助防御方更快修补系统。看点：AI在攻防两端同时发力，安全行业的工作方式正在被改写。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+          "tag": "网络安全"
+        },
+        {
+          "title": "微软CEO批AI实验室制造危机又靠危机赚钱",
+          "summary": "纳德拉在个人博客发文，批评AI实验室既制造了网络安全危机，又借机从中获利。看点：头部大厂掌门人公开点名同行，AI安全责任之争正在升级。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+          "tag": "AI安全"
+        }
+      ]
+    },
+    "tech": {
+      "label": "科技硬核",
+      "items": [
+        {
+          "title": "苹果推送iOS 18.7.13，修复连Wi-Fi时流量被拦截",
+          "summary": "苹果今日向iPhone和iPad用户推送iOS/iPadOS 18.7.13更新（版本号22H401），修复连接Wi-Fi时上网流量被拦截的问题。看点：影响日常上网的bug被修复，老设备用户建议尽快升级。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/045/421.htm",
+          "tag": "系统更新"
+        },
+        {
+          "title": "AT&T就两起数据泄露支付5900万美元与43州和解",
+          "summary": "美国电信运营商AT&T将向43个州支付5900万美元，就其未能妥善保护客户数据的指控达成和解，事件波及上亿用户。看点：数据泄露的代价越来越高，企业安全合规压力加大。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/045/414.htm",
+          "tag": "数据泄露"
+        },
+        {
+          "title": "索尼放弃收购镜头制造商腾龙，消费电子市场波动",
+          "summary": "索尼集团已放弃对日本镜头制造商腾龙的收购提案，腾龙确认收到索尼撤回收购提案的通知。看点：消费电子需求波动下，巨头并购策略转向谨慎。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeyiae0922530.shtml",
+          "tag": "并购终止"
+        },
+        {
+          "title": "澳大利亚连遭黑客攻击，总理称将高度警惕",
+          "summary": "政府网站、超市、零售商等接连被黑，澳政府誓言对网络攻击浪潮保持高度警惕。看点：多行业同时中招，网络安全风险正从个案变成系统性威胁。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeyiaa2627992.shtml",
+          "tag": "网络安全"
+        },
+        {
+          "title": "苹果推送visionOS 27.3.1，距上版仅7天",
+          "summary": "苹果向Vision Pro用户推送visionOS 27.3.1正式版，内部版本号24N340。看点：更新节奏明显加快，头显系统正在密集修补问题。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/045/418.htm",
+          "tag": "苹果"
+        },
+        {
+          "title": "Epic今日免费送《我在地府打麻将》",
+          "summary": "Epic商城今日限免《Demonic Mahjong》，领取截止到12月23日0点。看点：免费领游戏还能顺手薅羊毛，手慢就没了。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/045/416.htm",
+          "tag": "游戏"
+        }
+      ]
+    },
+    "finance": {
+      "label": "财经 · 市场",
+      "items": [
+        {
+          "title": "黄仁勋发内部年终信：I'm all in，向员工致歉打气",
+          "summary": "当地时间12月21日，英伟达CEO黄仁勋向全体员工发出内部备忘录，向员工致歉并打气，誓言全力以赴。看点：AI芯片龙头掌舵人的态度，牵动市场对英伟达后续走势的判断。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeyatx7323451.shtml",
+          "tag": "英伟达"
+        },
+        {
+          "title": "沃伦敦促司法部严格审查英伟达129.3亿美元收购Hugging Face",
+          "summary": "美国民主党参议员伊丽莎白·沃伦周一呼吁司法部严格审查英伟达以129.3亿美元收购Hugging Face的交易，警告可能进一步巩固其市场地位。看点：AI芯片巨头并购面临监管阻力，交易能否落地存疑。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeyaue2709284.shtml",
+          "tag": "反垄断"
+        },
+        {
+          "title": "马斯克和SpaceX向920万美国儿童赠股，总值约28亿美元",
+          "summary": "当地时间周一开始，马斯克及其旗下SpaceX向920万名美国儿童的投资账户发放总价值约28亿美元的股票。看点：罕见的全民赠股操作，背后动机和对市场的影响值得关注。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/045/438.htm",
+          "tag": "赠股"
+        },
+        {
+          "title": "阿波罗旗下私募信贷基金连续第四个季度限制赎回",
+          "summary": "阿波罗全球管理公司再次限制投资者从旗下一只私募信贷基金赎回资金，赎回申请已整整一年未能全额满足。看点：私募信贷流动性压力持续，警惕信用市场风险传导。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeyaua8356106.shtml",
+          "tag": "私募信贷"
+        },
+        {
+          "title": "索尼撤回对腾龙的全面收购提案",
+          "summary": "腾龙公告称已收到索尼撤回收购提案的通知，该提案于今年7月底提出。看点：日本光学巨头之间的整合告吹，腾龙后续走向值得关注。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeyauh0999694.shtml",
+          "tag": "并购"
+        }
+      ]
+    },
+    "economy": {
+      "label": "宏观经济",
+      "items": [
+        {
+          "title": "美国对进口无烟煤征收100%关税，盟友设15%上限",
+          "summary": "白宫发布公告，美国对进口无烟煤征收100%关税，对来自欧盟、日本、韩国、瑞士和列支敦士登的无烟煤进口关税设定15%上限。看点：贸易保护措施加码，大宗商品和能源贸易格局受扰动。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeyauh0949245.shtml",
+          "tag": "关税"
+        },
+        {
+          "title": "浦东前11个月进出口首破3万亿元，同比增24.9%",
+          "summary": "据上海海关统计，今年前11个月上海浦东新区外贸进出口总值历史首次突破3万亿元，达3.13万亿元，同比增长24.9%，船舶、集成电路、新能源汽车等高端制造产品出口均两位数增长。看点：高端制造出口成为外贸增长引擎。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752691.shtml",
+          "tag": "外贸数据"
+        },
+        {
+          "title": "美国国会通过首个预测市场法案，禁止战争死亡类博彩",
+          "summary": "美国国会周一通过首个两党共同支持的预测市场法案，禁止CFTC注册实体上市有关恐怖主义、暗杀、死亡、战争或军事行动的合约。看点：预测市场迎来监管框架，行业边界被划定。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeyatx7335892.shtml",
+          "tag": "预测市场"
+        },
+        {
+          "title": "浙江预计制造业增加值突破3万亿元，集群营收超10万亿",
+          "summary": "12月21日浙江省先进制造业大会透露，今年浙江预计制造业增加值突破3万亿元，“415X”先进制造业集群预计营收突破10万亿元，贡献规上工业营收增量的九成。看点：制造业大省的产业升级路径具有风向标意义。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752570.shtml",
+          "tag": "制造业"
+        },
+        {
+          "title": "西藏与怀柔实验室签约，加快氢氧产业发展",
+          "summary": "西藏自治区政府与怀柔实验室在北京签署战略合作协议，推动氢氧产业发展。看点：高原清洁能源布局提速，氢氧产业或成区域新增长点。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752551.shtml",
+          "tag": "清洁能源"
+        }
+      ]
+    },
+    "education": {
+      "label": "教育",
+      "items": [
+        {
+          "title": "北方多地中小学生放“雪假”，3天连休带火周边消费",
+          "summary": "近期我国北方多地中小学生先后放雪假，多数为3个工作日与周末连休形成5天假期，带动周边冰雪消费。看点：地方性假期嵌入教学安排，教育政策与消费联动的新尝试。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752650.shtml",
+          "tag": "雪假"
+        },
+        {
+          "title": "2026高校科技成果交易会在重庆开幕，首次落地西部",
+          "summary": "2026高校科技成果交易会21日在重庆开幕，这是大会首次落地中国西部地区，旨在推动科技创新与产业创新深度融合。看点：高校科研成果转化加速，西部创新资源对接迎来窗口。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752576.shtml",
+          "tag": "成果转化"
+        }
+      ]
+    },
+    "internet": {
+      "label": "互联网大厂",
+      "items": [
+        {
+          "title": "DeepMind可解释性研究员因担忧AI发展速度辞职",
+          "summary": "Google DeepMind可解释性研究员Neel Nanda因担忧AI快速进步而辞职，呼吁政府干预放缓前沿AI发展。看点：大厂内部安全派与加速派的分歧公开化，AI治理争议升温。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+          "tag": "AI治理"
+        },
+        {
+          "title": "Proton推出隐私翻译服务，支持75种语言不存内容",
+          "summary": "Proton推出AI驱动的隐私翻译服务，可翻译文本、图片和文档，覆盖75种语言，不保留用户内容也不用于训练模型。看点：隐私优先的翻译工具挑战谷歌翻译，用户数据主权受关注。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+          "tag": "隐私翻译"
+        },
+        {
+          "title": "澳门轻轨上线首批多元支付闸机，支持支付宝微信乘车码",
+          "summary": "澳门轻轨首批逾80条多元电子支付闸机今起投运，覆盖全线车站，新增支付宝、微信等乘车码及全国交通一卡通。看点：跨境出行支付更便利，大湾区互联互通再进一步。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/045/413.htm",
+          "tag": "移动支付"
+        }
+      ]
+    },
+    "life": {
+      "label": "生活 · 消费",
+      "items": [
+        {
+          "title": "大病筹款灰产链曝光：菜市场“一元购”套取微信群发",
+          "summary": "据《羊城晚报》报道，广州、佛山等地菜市场周边出现“一元购”摊位，摊主操作市民手机群发大病筹款链接，部分团队按比例分成，患者实际到手金额大幅缩水。看点：筹款灰产侵害善意，捐款前需多留个心眼。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752687.shtml",
+          "tag": "筹款灰产"
+        },
+        {
+          "title": "今日冬至：北半球白昼最短的一天",
+          "summary": "今天是二十四节气中的冬至，太阳直射南回归线，北半球白昼最短。看点：数九寒天正式开始，也是岁末年味渐浓的节点。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/045/415.htm",
+          "tag": "节气"
+        }
+      ]
+    }
+  },
+  "watchlist": {
+    "stocks": [
+      {
+        "id": "sh000001",
+        "name": "上证指数",
+        "code": "000001",
+        "value": 3624.26,
+        "unit": "点",
+        "changePct": 0.12,
+        "ytd": null,
+        "note": "A股大盘基准 · 实时行情"
+      },
+      {
+        "id": "sz399006",
+        "name": "创业板指",
+        "code": "399006",
+        "value": 2365.32,
+        "unit": "点",
+        "changePct": 1.15,
+        "ytd": null,
+        "note": "成长股风向标 · 实时行情"
+      },
+      {
+        "id": "comex_gold",
+        "name": "COMEX 黄金(期货)",
+        "code": "GC",
+        "value": 4500,
+        "unit": "美元/盎司",
+        "changePct": null,
+        "ytd": null,
+        "static": true,
+        "note": "静态参考值 · 未接实时行情源，涨跌以行情软件为准"
+      }
+    ],
+    "funds": [
+      {
+        "id": "fund_founder",
+        "name": "方正富邦新兴成长混合A",
+        "code": "—",
+        "value": 2.2426,
+        "unit": "累计净值(元)",
+        "changePct": null,
+        "ytd": 64.32,
+        "note": "分散配置电新/有色/化工，年内回报 64.32%，同类前 5%"
+      },
+      {
+        "id": "fund_yinhua",
+        "name": "银华甄选价值成长混合A",
+        "code": "—",
+        "value": 1.9302,
+        "unit": "累计净值(元)",
+        "changePct": null,
+        "ytd": 30.85,
+        "note": "化工/电力对冲配置，近一年最大回撤仅 14.20%"
+      },
+      {
+        "id": "fund_wanjia",
+        "name": "万家精选混合A",
+        "code": "—",
+        "value": 3.6882,
+        "unit": "累计净值(元)",
+        "changePct": null,
+        "ytd": 36.38,
+        "note": "能源为底，逢低布局消费/有色，年内 36.38%"
+      },
+      {
+        "id": "fund_huaan_gold",
+        "name": "华安黄金ETF",
+        "code": "518880",
+        "value": 1031,
+        "unit": "规模(亿元)",
+        "changePct": null,
+        "ytd": null,
+        "note": "黄金主题基金龙头，规模 1031 亿元"
+      }
+    ]
+  }
+}
