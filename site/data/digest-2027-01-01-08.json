@@ -1,0 +1,382 @@
+{
+  "date": "2027-01-01",
+  "slot": "08",
+  "edition": "晨报",
+  "updatedAt": "2027-01-01T09:01:00+08:00",
+  "coverage": {
+    "from": "2026-12-31T21:30:00+08:00",
+    "to": "2027-01-01T09:00:00+08:00"
+  },
+  "siteName": "每日前沿简报",
+  "sections": {
+    "headlines": {
+      "label": "今日必读",
+      "items": [
+        {
+          "title": "医疗保障法今起施行，首部医保基础性法律落地",
+          "summary": "我国医疗保障领域首部基础性、综合性法律《医疗保障法》今天正式施行，明确公民依法参加基本医疗保险的权利和义务，并为长期护理保险制度提供法律支撑。看点：从参保、异地就医结算到失能人员长期护理，这部法律直接关系每个人的就医保障。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758307.shtml",
+          "tag": "医保新法"
+        },
+        {
+          "title": "习近平发表2027年新年贺词，国际媒体聚焦中国成就",
+          "summary": "国家主席习近平新年前夕发表二〇二七年新年贺词，多家国际媒体高度关注，报道聚焦中国2026年多领域发展成就。看点：新年贺词是观察新一年政策方向的重要窗口，国际舆论的解读也值得留意。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758284.shtml",
+          "tag": "新年贺词"
+        },
+        {
+          "title": "2027年大幕拉开：党的二十一大将召开，建军百年在即",
+          "summary": "中新网盘点2027年重要节点：党的二十一大将要召开，人民军队迎来建军百年，多个特殊时间节点值得铭记。看点：今年是政治与军事大年，相关议程将影响全年政策节奏。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758278.shtml",
+          "tag": "年度前瞻"
+        },
+        {
+          "title": "美国30年期房贷利率升至7.25%，连续15周高于7%",
+          "summary": "美国房地美12月31日数据显示，30年期固定抵押贷款平均利率升至7.25%，为11月19日以来最高，已连续15周维持在7%以上。看点：高利率持续压制美国购房需求，也牵动全球资产定价。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758291.shtml",
+          "tag": "美国房贷"
+        },
+        {
+          "title": "千亿消费补贴“续费”，以旧换新政策新年再优化",
+          "summary": "2027年千亿消费补贴继续实施，以旧换新政策进一步优化，此前已撬动万亿级销售。看点：补贴延续直接影响家电、汽车等大件消费，想换新的可以关注细则。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758298.shtml",
+          "tag": "消费补贴"
+        }
+      ]
+    },
+    "ai": {
+      "label": "AI · 大模型动态",
+      "items": [
+        {
+          "title": "SpaceX推出Grok 5测试版，首次回复速度提升约60%",
+          "summary": "北京时间1月1日凌晨，SpaceX正式推出Grok 5测试版，首批面向Ultra订阅用户和受邀测试者开放，Grok Bot首次回复速度提升约60%。看点：开年第一场旗舰模型更新，订阅用户可抢先体验，也意味着新一轮模型竞赛提前开打。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/050/682.htm",
+          "tag": "新模型"
+        },
+        {
+          "title": "华为昇腾Atlas 650E适配DeepSeek-V4.1-Flash，单卡解码破5000 tokens/s",
+          "summary": "华为计算宣布Atlas 650E深度适配DeepInfer算子库，完成DeepSeek-V4.1-Flash部署优化，128K上下文实测单卡纯解码吞吐突破5000 tokens/s，吞吐最高提升81.4%，平均单字时延低至8.1毫秒。看点：国产算力+国产模型组合的推理效率再上台阶，直接降低长文本应用成本。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/050/668.htm",
+          "tag": "国产算力"
+        },
+        {
+          "title": "AI开始产出连数学家都觉得奇怪的数学，专家也看不懂",
+          "summary": "TechCrunch报道称，AI可能正在自行产生新想法，包括一种专家也感到陌生的新型数学。看点：如果AI真能独立提出数学概念，科研范式可能被改写，值得持续跟踪。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+          "tag": "AI科研"
+        },
+        {
+          "title": "Claude Desktop被曝向第三方追踪器发送明文聊天标题",
+          "summary": "开发者披露Claude Desktop通过隐蔽子域名向第三方追踪器Sift发送明文聊天标题，相关证据已整理到GitHub仓库。看点：AI助手处理敏感对话，隐私泄露风险直接关系每个用户。",
+          "source": "Hacker News",
+          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+          "tag": "隐私泄露"
+        },
+        {
+          "title": "Opus 5.5被指激进检查许可证，拒绝触碰受限代码",
+          "summary": "Hacker News用户反映Opus 5.5突然开始激进检查许可证，例如拒绝处理许可证禁止在美国使用的minimax h3，即使用户移除相关引导仍会触发。看点：模型“合规审查”越来越严，可能影响开发者的实际工作流。",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51139671",
+          "tag": "模型合规"
+        },
+        {
+          "title": "AI项目死亡名单：苹果Siri和OpenAI超级应用都翻车",
+          "summary": "TechCrunch整理了一份持续更新的AI项目与初创公司失败清单，涵盖苹果多次跳票的Siri AI和OpenAI混乱的“超级应用”发布。看点：这份“AI坟场”能帮人看清哪些热门项目只是泡沫，也提醒创业者别重蹈覆辙。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+          "tag": "AI"
+        }
+      ]
+    },
+    "tech": {
+      "label": "科技硬核",
+      "items": [
+        {
+          "title": "芯片需求推动韩国2026年出口额创新高，达1.193万亿美元",
+          "summary": "韩国产业通商资源部初步数据显示，2026年韩国出口额增长68.2%，达到创纪录的1.193万亿美元，主要受全球半导体强劲需求推动。看点：芯片景气度仍是全球贸易的核心变量，韩国数据是重要先行指标。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawaq0009538.shtml",
+          "tag": "芯片出口"
+        },
+        {
+          "title": "微软改造约30年历史的MMC界面，Win11推进WinUI统一",
+          "summary": "Windows Latest通过审查GitHub代码变动发现，微软正推进Windows 11原生WinUI改造，覆盖设备管理器、磁盘管理等，并着手现代化改造已有约30年历史的MMC管理控制台。看点：老用户熟悉的系统管理界面或将大变样，Win11视觉统一迈出实质一步。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/050/684.htm",
+          "tag": "系统界面"
+        },
+        {
+          "title": "Firefox借欧盟DMA获800万新用户，浏览器选择屏见效",
+          "summary": "Mozilla CEO透露，受益于欧盟《数字市场法》强制苹果和谷歌展示浏览器选择屏，Firefox获得逾800万新用户，截至今年5月已带来逾600万新用户且留存率高。看点：监管正在改变浏览器市场格局，用户选择权明显增强。",
+          "source": "奇客Solidot",
+          "url": "https://www.solidot.org/story?sid=86310",
+          "tag": "浏览器竞争"
+        },
+        {
+          "title": "4chan全站限制色情内容，Deepfake同样适用",
+          "summary": "美国匿名图像讨论版4chan修改Global Rule 5规则，全站禁止发布含可识别身份真人的裸体或性行为露骨内容，计算机生成的Deepfake内容同样受限。看点：老牌匿名社区收紧规则，被视为一个时代的结束，也反映AI换脸治理压力。",
+          "source": "奇客Solidot",
+          "url": "https://www.solidot.org/story?sid=86312",
+          "tag": "平台新规"
+        },
+        {
+          "title": "诺福克南方铁路就俄亥俄脱轨事故赔1.65亿美元",
+          "summary": "俄亥俄州和宾夕法尼亚州总检察长宣布，诺福克南方铁路公司将支付超过1.65亿美元，用于应对2023年东巴勒斯坦列车脱轨事故。看点：这笔和解金给持续多年的环境与安全追责画上阶段性句号，也凸显铁路危化品运输的监管压力。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawas0577062.shtml",
+          "tag": "事故和解"
+        },
+        {
+          "title": "研究发现：商科背景CEO上任后更爱压低员工工资",
+          "summary": "马里兰大学分析美国和丹麦数据发现，有商科学位的CEO上任五年内，美国企业工资水平下降6%、劳动收入份额降5个百分点，丹麦分别降3%和3个百分点。看点：研究证实这是因果关系，商科CEO更偏向股东价值，普通打工人可能因此吃亏。",
+          "source": "奇客Solidot",
+          "url": "https://www.solidot.org/story?sid=86311",
+          "tag": "职场研究"
+        }
+      ]
+    },
+    "finance": {
+      "label": "财经 · 市场",
+      "items": [
+        {
+          "title": "美股四连阴告别2026，布油涨超7%、铜矿股爆发",
+          "summary": "2026年最后一个交易日美股全线收跌、日线四连阴，半导体与光通信持续低迷，关税引爆铜矿股，中东阴云下布油涨超7%，10年期美债收益率突破5.20%，中概股逆势走强。看点：跨年夜的资产异动预示2027年开局仍由地缘与关税主导。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/roll/2027-01-01/doc-inkhawan4353983.shtml",
+          "tag": "美股收官"
+        },
+        {
+          "title": "英伟达2026年股价大跌近28%，市值蒸发2.52万亿美元",
+          "summary": "截至2026年最后一个交易日，英伟达股价全年下跌27.69%，市值蒸发2.52万亿美元，创2022年以来最差年度表现，12月31日收报134.85美元。看点：AI龙头的深度回调，是市场对算力叙事重新定价的信号。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/050/686.htm",
+          "tag": "英伟达大跌"
+        },
+        {
+          "title": "2026年美股收官，存储芯片巨头全年涨超138%",
+          "summary": "2026年美股交易收官，三大指数连续第4个交易日收跌但年线收涨，标普500连续第4年年线上涨，存储芯片巨头全年涨超138%。看点：指数与个股分化明显，存储芯片成为年度最大赢家之一。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawak8555853.shtml",
+          "tag": "年度行情"
+        },
+        {
+          "title": "美铜飙涨近20%，布油重返90美元，特朗普再掀行情",
+          "summary": "2026年最后一个交易日，特朗普新一轮关税与地缘动作冲击市场，外界对伊朗面临新一轮攻击的猜测使油价飙升约6%，布油重返90美元，美铜飙涨近20%。看点：大宗商品剧烈波动，直接传导至制造业成本与通胀预期。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/roll/2027-01-01/doc-inkhawas0568668.shtml",
+          "tag": "大宗异动"
+        },
+        {
+          "title": "“七巨头”2026年仅三只跑赢大盘，苹果亚马逊领涨",
+          "summary": "2026年美股创历史新高，但“七巨头”表现分化，仅三只跑赢大盘，苹果与亚马逊涨幅居前。看点：科技巨头内部洗牌，抱团买龙头的策略需要重新审视。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawan4366280.shtml",
+          "tag": "七巨头"
+        }
+      ]
+    },
+    "economy": {
+      "label": "宏观经济",
+      "items": [
+        {
+          "title": "美国拟将加拿大汽车及零部件关税提至35%，加总理强烈回应",
+          "summary": "美国宣布将加拿大产乘用车及核心汽车零部件附加关税提高至35%，加拿大总理卡尼称措施“完全毫无道理”，并指其直接违反《美墨加协定》，表示若实施将采取适当行动。看点：北美汽车供应链再受冲击，关税战可能推高车价。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/world/gjcj/2027-01-01/doc-inkhawap9997958.shtml",
+          "tag": "美加关税"
+        },
+        {
+          "title": "特朗普对在美新建工厂车企给予进口关税优惠",
+          "summary": "特朗普签署行政命令，授权商务部长建立配额制度，对在美国新建工厂的全球汽车制造商提供较低关税税率。看点：关税“胡萝卜”意在把制造业拉回美国，全球车企布局或加速调整。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkharun8600625.shtml",
+          "tag": "关税优惠"
+        },
+        {
+          "title": "拉加德祝贺欧元流通25周年：欧元区扩至21国惠及3.58亿人",
+          "summary": "欧洲央行行长拉加德在新年贺词中表示，欧元纸币硬币自2002年1月1日流通至今已25年，欧元区扩至21国、惠及3.58亿民众。看点：欧元走过四分之一世纪，其国际地位与欧洲经济前景仍是市场焦点。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawan4343565.shtml",
+          "tag": "欧元25年"
+        },
+        {
+          "title": "英国首相伯纳姆承诺2027年为“行动之年”，力压生活成本",
+          "summary": "英国首相安迪·伯纳姆表示2027年将是“行动之年”，正致力于压低生活成本并兑现一系列长期承诺，其出任首相已有五个月。看点：财政吃紧下的英国如何平衡民生与预算，将影响英镑与英债走势。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawak8535652.shtml",
+          "tag": "英国经济"
+        },
+        {
+          "title": "加拿大政府建议储备应急现金，银行现创纪录取现潮",
+          "summary": "加拿大政府建议民众储备现金以应对金融机构可能遭遇的AI辅助网络攻击，此后流通中加元现金规模激增，银行迎来创纪录取现潮。看点：AI网络攻击风险已开始影响普通人的现金管理习惯。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkharuq4442385.shtml",
+          "tag": "现金储备"
+        }
+      ]
+    },
+    "education": {
+      "label": "教育",
+      "items": [
+        {
+          "title": "加州同意加入特朗普联邦择校计划，教师工会反对",
+          "summary": "尽管教师工会反对，加州州长纽森成为最新一位让本州加入特朗普新设择校计划的民主党州长，加州由此参与这一备受争议的倡议。看点：联邦择校计划跨党派推进，美国公立教育格局可能生变。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawan4408624.shtml",
+          "tag": "择校计划"
+        },
+        {
+          "title": "轻体育把赛事搬进校园商圈，带动“顺便消费”",
+          "summary": "从上海徐汇西岸的FISE赛事到宝山校园彩绳、静安公园三人篮球，轻体育不靠重资产场馆，把运动体验嵌入滨水、商圈、校园和社区。看点：校园与社区体育正在成为城市消费新入口，也改变青少年的运动方式。",
+          "source": "中新网",
+          "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758303.shtml",
+          "tag": "校园体育"
+        }
+      ]
+    },
+    "internet": {
+      "label": "互联网大厂",
+      "items": [
+        {
+          "title": "微信官宣公众号评论区可以发语音了",
+          "summary": "微信官方1月1日发文宣布，微信公众号评论区支持发送语音。看点：评论区从纯文字走向语音，公众号互动方式迎来新变化。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/050/687.htm",
+          "tag": "微信新功能"
+        },
+        {
+          "title": "腾讯客服回应：微信暂无付费云存储，iOS小范围测试同步iCloud",
+          "summary": "腾讯客服回应称目前没有微信官方聊天记录云备份功能，微信服务器不保存聊天记录，iOS版WeChat正小范围测试同步到个人iCloud。看点：聊天记录备份是刚需，苹果用户有望先受益。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/050/679.htm",
+          "tag": "聊天备份"
+        },
+        {
+          "title": "腾讯发全员信：所有业务站上AI前线，重启创业",
+          "summary": "腾讯发布新年全员信，提出所有业务站上AI前线、每一个成熟业务都应成为新的创业阵地。看点：大厂开年定调AI，组织与资源分配将随之调整。",
+          "source": "极客公园",
+          "url": "http://www.geekpark.net/news/376244",
+          "tag": "全员信"
+        },
+        {
+          "title": "飞书CEO谢欣将转岗，继续兼任飞书首席顾问",
+          "summary": "据早报消息，飞书CEO谢欣将转岗，继续兼任飞书首席顾问。看点：协同办公赛道竞争激烈，核心管理层变动值得关注。",
+          "source": "爱范儿",
+          "url": "https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign",
+          "tag": "高管变动"
+        },
+        {
+          "title": "微信上线云备份，128GB iPhone终于能喘口气",
+          "summary": "爱范儿实测微信云备份功能，并附上微信瘦身指南，帮存储吃紧的用户清理空间。看点：云备份来得有点晚，但对小容量手机用户来说，终于不用再为聊天记录删照片了。",
+          "source": "爱范儿",
+          "url": "https://www.ifanr.com/1705951?utm_source=rss&utm_medium=rss&utm_campaign",
+          "tag": "微信"
+        }
+      ]
+    },
+    "life": {
+      "label": "生活 · 消费",
+      "items": [
+        {
+          "title": "高频数据看开年：元旦第一程大家都去哪了",
+          "summary": "新浪通过酒店、机票等预订数据分析发现，与上个元旦相比，今年元旦出行呈现新变化。看点：开年出行数据是观察消费复苏的第一手信号，计划出游的可参考。",
+          "source": "新浪",
+          "url": "https://finance.sina.com.cn/chanjing/b/2027-01-01/doc-inkhawas0589176.shtml",
+          "tag": "元旦出行"
+        },
+        {
+          "title": "足彩27001期伤停：西布罗姆4主力缺阵，铁锤3人伤缺",
+          "summary": "新浪彩票发布胜负彩第27001期伤停速览，本期焦点是利兹联2人伤缺、埃弗顿1人伤缺，西布罗姆4名主力缺阵。看点：伤停信息直接影响投注判断，想买足彩的球迷可以先看看这份名单再下手。",
+          "source": "新浪",
+          "url": "https://sports.sina.com.cn/l/2026-12-31/doc-inkfyxmq0967871.shtml",
+          "tag": "足彩"
+        }
+      ]
+    }
+  },
+  "watchlist": {
+    "stocks": [
+      {
+        "id": "sh000001",
+        "name": "上证指数",
+        "code": "000001",
+        "value": 3610.97,
+        "unit": "点",
+        "changePct": 0.76,
+        "ytd": null,
+        "note": "A股大盘基准 · 实时行情"
+      },
+      {
+        "id": "sz399006",
+        "name": "创业板指",
+        "code": "399006",
+        "value": 2227.2,
+        "unit": "点",
+        "changePct": 1.45,
+        "ytd": null,
+        "note": "成长股风向标 · 实时行情"
+      },
+      {
+        "id": "comex_gold",
+        "name": "COMEX 黄金(期货)",
+        "code": "GC",
+        "value": 4500,
+        "unit": "美元/盎司",
+        "changePct": null,
+        "ytd": null,
+        "static": true,
+        "note": "静态参考值 · 未接实时行情源，涨跌以行情软件为准"
+      }
+    ],
+    "funds": [
+      {
+        "id": "fund_founder",
+        "name": "方正富邦新兴成长混合A",
+        "code": "—",
+        "value": 2.2426,
+        "unit": "累计净值(元)",
+        "changePct": null,
+        "ytd": 64.32,
+        "note": "分散配置电新/有色/化工，年内回报 64.32%，同类前 5%"
+      },
+      {
+        "id": "fund_yinhua",
+        "name": "银华甄选价值成长混合A",
+        "code": "—",
+        "value": 1.9302,
+        "unit": "累计净值(元)",
+        "changePct": null,
+        "ytd": 30.85,
+        "note": "化工/电力对冲配置，近一年最大回撤仅 14.20%"
+      },
+      {
+        "id": "fund_wanjia",
+        "name": "万家精选混合A",
+        "code": "—",
+        "value": 3.6882,
+        "unit": "累计净值(元)",
+        "changePct": null,
+        "ytd": 36.38,
+        "note": "能源为底，逢低布局消费/有色，年内 36.38%"
+      },
+      {
+        "id": "fund_huaan_gold",
+        "name": "华安黄金ETF",
+        "code": "518880",
+        "value": 1031,
+        "unit": "规模(亿元)",
+        "changePct": null,
+        "ytd": null,
+        "note": "黄金主题基金龙头，规模 1031 亿元"
+      }
+    ]
+  }
+}
